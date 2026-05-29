@@ -1,0 +1,7 @@
+original_tuple = (10, 20, 40, 5, 70)
+result = int(''.join(map(str, original_tuple)))
+print("Original tuple:")
+print(original_tuple)
+print("Convert the said tuple of positive integers into an integer:")
+print(result)
+print()
